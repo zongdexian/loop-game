@@ -1,0 +1,67 @@
+/* Warm wooden diorama. Heroes belong exclusively to the six-skill panel. */
+:root{--paper:#fff3df;--ink:#654c40;--jade:#89966c;--coral:#bd806a;--yellow:#dcb873}
+body{background:#e7bf9a;background-image:radial-gradient(#d5a785 .7px,transparent .8px);background-size:10px 10px}
+#game{background:linear-gradient(#f1c8a4,#f9dfbb 26%,#eddcb5 60%,#f8edda);min-height:560px}
+#game::before{opacity:.045}
+#game .screen{background:linear-gradient(150deg,#ffefda,#f4e2c0 60%,#e2d2b0)}
+#game #start-screen{background:radial-gradient(ellipse at 50% 40%,#d9d0a2,#f5e2c1 65%,#ffecd4)}
+#start-logo{color:#6b5140}#start-logo span{color:#9b765e}#start-logo i{color:#9d9171}
+.edition,#start-subtitle{color:#aa8c6b}.comic-spark{color:#d7aa70}.showcase-seal{color:#b18b6b;border-color:#b18b6b}
+#showcase::before{background:radial-gradient(ellipse,#ebd794,#d3c68d88 45%,transparent 74%)}
+#showcase::after{opacity:.17;background:radial-gradient(#b99b6b 1px,transparent 1.4px);background-size:6px 6px}
+.showcase-ground{background:radial-gradient(ellipse,#a9906377,transparent 65%)}.orbit{border-color:#bba97655}.orbit-two{border-color:#bc9b8a44}
+#hero-picker button{background:#eee0c3;color:#a08b6c}#hero-picker button.selected,#evolution-tabs .selected{background:#8c916b;border-color:#8c916b;color:#fff5e0}
+#hero-card,#evolution-tabs button{border-color:#dac9a7}#hero-card p{color:#9b9276;letter-spacing:.3px;font-size:9px}.hero-element{background:#eddbb1;border-color:#d5c093;color:#9c7d49}
+#btn-start{background:linear-gradient(110deg,#a18f63,#b7a779);box-shadow:0 4px 0 #867653,0 9px 18px #9e83551c}
+#btn-start:active{box-shadow:0 1px 0 #867653}
+#sound-toggle{border-color:#d8c19b;background:#f9e7c9;color:#9b8063}#sound-toggle[aria-pressed=true]{background:#9da57a;border-color:#9da57a}
+#journey-hud .eyebrow{color:#a08c6a;letter-spacing:1.6px}#chapter-label{color:#755c46}
+#evolution-label{border-color:#d1bb94;background:#f8e7cb; color:#9c8567}
+#game-timer{color:#a88d6c}#boss-counter{background:#c68d7c28;color:#a16f58}#enemy-counter{color:#9a895e}
+#cloudscape{top:0;height:calc(100% - 230px);background:url('/assets/village-sky.svg') center/100% 100% no-repeat;opacity:.9;mask-image:linear-gradient(transparent,#000 120px,#000 85%,transparent)}
+#game:not([data-screen=battle]) #bottom-section,#game:not([data-screen=battle]) #slots-row,#game:not([data-screen=battle]) #fortress{visibility:hidden}
+#fortress-grid{opacity:0}#fortress-interior{left:165px;top:40px;width:60px;height:60px}
+#conveyor-wrapper::before{position:absolute;content:'西 行 路';color:#9d825c;font-size:8px;letter-spacing:3px;top:-7px;white-space:nowrap}
+#conveyor-belt{background:none}.road-start,.road-end{background:#e8d4b5d9;color:#987b59;font-size:7px;bottom:-3px}
+#road-status{position:absolute;left:50%;transform:translateX(-50%);bottom:-10px;white-space:nowrap;font-size:7px;letter-spacing:.4px;color:#9e825f;background:#f4e7cbcf;padding:2px 5px;border-radius:5px}
+#slots-row{width:304px;height:44px;padding:0;gap:7px}
+#slots-row::before{top:-12px;content:'待命席 · 点击再次出兵';color:#9d8b69;font-size:7px}
+.slot{height:44px;background:#f3e8d199;border-color:#c6b78c;border-radius:9px}.slot:empty::after{color:#d0c39f}.slot.has-item{background:#fff2d9;border-color:#c9b488}
+#bottom-section{bottom:calc(env(safe-area-inset-bottom) + 9px);padding:9px 9px 7px;width:calc(100% - 28px);background:linear-gradient(150deg,#fff7e8ed,#f4e9d5ed);border-color:#dccaab;box-shadow:0 3px 0 #d3c39d77;border-radius:18px}
+#bottom-section::before{content:'派出小兵 · 同色自动攻击';top:-16px;color:#9c8b67;font-size:8px;letter-spacing:1px}
+#bottom-shapes{gap:7px}
+#bottom-shapes .bottom-shape{height:64px;background:linear-gradient(145deg,#f4dfac,#f4e8cb);min-width:0;flex:1;border-radius:10px}
+#bottom-shapes .bottom-shape[data-type=triangle]{background:linear-gradient(145deg,#eec7bb,#f2ddd0)}
+#bottom-shapes .bottom-shape[data-type=circle]{background:linear-gradient(145deg,#c9dedc,#e1e7da)}
+#bottom-shapes .bottom-shape::after{bottom:3px;font-size:8px;color:#927d5d}
+#bottom-shapes .shape{width:49px!important;height:49px!important}
+.bottom-shape.locked{opacity:.6;pointer-events:auto!important;cursor:wait}
+.bullet-badge{background:#9b8461;color:#fff7e8;border:1px solid #fff5e2;top:0;right:-3px}
+.conveyor-item-wrap .bullet-badge{top:-9px;right:-3px;height:14px;min-width:16px;font-size:7px}
+#spirit-header{display:flex;align-items:center;justify-content:space-between;margin:8px 1px 4px;font-size:10px;color:#887858;letter-spacing:.6px}
+#spirit-header small{font-size:7px;opacity:.65;margin-left:4px}#spirit-header b{font-size:11px;color:#ab8c4b}
+#spirit-meter{height:4px;overflow:hidden;border-radius:4px;background:#e6d9c0;margin:0 1px 7px}
+#spirit-fill{width:30%;height:100%;border-radius:4px;background:linear-gradient(90deg,#c8b473,#a4b69d);transition:width .2s ease}
+#skill-row{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:5px}
+.skill-button{position:relative;display:flex;align-items:center;flex-direction:column;border:1px solid #ccbb8f;background:linear-gradient(#fff8e9,#f0e2bd);border-radius:9px;height:61px;padding:2px 0;min-width:0;color:#9a8054;box-shadow:0 2px 0 #d9cba9;overflow:visible}
+.skill-button:disabled{background:#ebe5d7;border-color:#d8cebc;box-shadow:none;color:#afa391}
+.skill-button:not(:disabled){box-shadow:0 2px 0 #c8b68b,0 0 8px #dcc67c44}
+.skill-button:active:not(:disabled){transform:translateY(2px);box-shadow:none}
+.skill-portrait{display:block;width:35px;height:35px;pointer-events:none}
+.skill-name{font-size:8px;line-height:12px;letter-spacing:1px}
+.skill-effect{font-size:6px;line-height:8px;opacity:.7;white-space:nowrap}
+.skill-cost{position:absolute;right:2px;top:1px;font-size:7px;min-width:13px;line-height:13px;color:#9b7846;background:#fff1cbd9;border-radius:4px;z-index:42;text-align:center}
+.skill-button:disabled .skill-cost{color:#b5aa97;background:#eee8dd}
+#battle-message{font-size:7px;line-height:14px;text-align:center;color:#aa9674;margin-top:5px;min-height:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#skill-banner{position:absolute;top:calc(env(safe-area-inset-top) + 104px);left:50%;transform:translateX(-50%) scale(.9);z-index:47;pointer-events:none;white-space:nowrap;color:#93723e;background:#fff1d6e8;border:1px solid #d9c18f;border-radius:20px;padding:6px 16px;font-size:11px;letter-spacing:2px;opacity:0;transition:opacity .12s,transform .12s}
+#skill-banner.visible{opacity:1;transform:translateX(-50%) scale(1)}
+#game:not([data-screen=battle]) #skill-banner{visibility:hidden}
+.level-card{background:#fff4df;border-color:#dccba9;box-shadow:0 3px 0 #e3d2ae}.level-card.locked{background:#eae0cc}.level-num{background:#a1a275}.level-card.locked .level-num{background:#d7cdb5}.level-name{color:#806a51}.level-desc{color:#ac9a7b}
+#btn-tutorial-start,#btn-next-level,#btn-back-home,#btn-resume,#btn-retry{background:#9fa074;box-shadow:0 4px 0 #85845f}
+#tutorial-title,#pause-title,#victory-title,#defeat-title,#clear-title{font-size:24px;color:#82694e}
+#tutorial-body{padding:17px;background:#fff5e2;border-color:#e1cfae}.tutorial-text strong{font-size:13px}.tutorial-text span{font-size:10px;color:#a18d6a}.tutorial-arrow{margin:10px 0;color:#a8aa7a}
+#victory-reward{padding:15px;background:#f0dfb5;border:1px solid #dac48d;border-radius:13px;text-align:center;line-height:1.8}
+#defeat-subtitle,#clear-subtitle{font-size:12px}
+@media(max-height:760px){.skill-name{line-height:10px}.skill-effect{font-size:6px;line-height:7px}}
+@media(max-height:760px){#bottom-section{padding:7px 8px 5px}#bottom-shapes .bottom-shape{height:56px}#bottom-shapes .shape{width:43px!important;height:43px!important}.skill-button{height:54px}.skill-portrait{width:31px;height:31px}.skill-name{font-size:7px}#spirit-header{margin-top:5px;font-size:9px}#spirit-meter{margin-bottom:5px}#battle-message{font-size:6px;margin-top:3px;line-height:12px;min-height:12px}#slots-row,.slot{height:40px}}
+@media(max-height:650px){#bottom-section{padding:6px 7px 4px;bottom:8px}#bottom-shapes .bottom-shape{height:47px}#bottom-shapes .shape{width:35px!important;height:35px!important}#bottom-shapes .bottom-shape::after{font-size:7px;bottom:1px}.skill-button{height:48px;border-radius:7px}.skill-portrait{width:27px;height:27px}.skill-cost{font-size:6px;right:1px;top:0}#spirit-header{font-size:8px;margin-top:4px}#spirit-header small{font-size:6px}#spirit-meter{height:3px;margin-bottom:4px}#battle-message{font-size:6px;line-height:10px;min-height:10px;margin-top:2px}#slots-row,.slot{height:36px}#slots-row::before{font-size:6px;top:-10px}#road-status{font-size:6px;bottom:-7px}#conveyor-wrapper::before{font-size:7px;top:-3px}#skill-banner{top:90px;font-size:9px;padding:4px 12px}#tutorial-title{font-size:20px}.tutorial-text strong{font-size:11px}.tutorial-text span{font-size:9px}}

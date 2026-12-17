@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="640" viewBox="0 0 480 640">
+  <defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#edb78e"/><stop offset=".5" stop-color="#f8dab2"/><stop offset="1" stop-color="#dbc9aa"/></linearGradient><linearGradient id="river" x2="1" y2="1"><stop stop-color="#c7adbf"/><stop offset="1" stop-color="#b6a0bd"/></linearGradient></defs>
+  <rect width="480" height="640" fill="url(#sky)"/>
+  <circle cx="371" cy="76" r="40" fill="#ffebc7" opacity=".6"/>
+  <path d="M0 204L23 165 39 182 72 114 98 159 130 205Z" fill="#ecc7a8"/>
+  <path d="M358 212L387 143 409 168 438 90 480 135V250Z" fill="#f4d6b9"/>
+  <path d="M410 197L438 90 456 154 480 135V248Z" fill="#e6bfa1"/>
+  <path d="M0 357Q85 344 120 408T250 466T480 411V640H0Z" fill="url(#river)"/>
+  <g fill="none" stroke="#f9e5c8" stroke-width="2" opacity=".65"><path d="M8 439l26 1m382 64l31-3M22 550l38-1m344 38l41 1"/></g>
+  <g fill="#f7e2c2" opacity=".65"><ellipse cx="52" cy="477" rx="10" ry="2"/><ellipse cx="447" cy="548" rx="10" ry="2"/></g>
+</svg>
